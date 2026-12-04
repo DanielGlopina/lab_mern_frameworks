@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: lab-mern
+    runtime: node
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: MONGO_URI
+        sync: false

@@ -1,0 +1,180 @@
+{
+  "products": [
+    {
+      "title": "Mechanical Keyboard",
+      "price": 1500,
+      "category": "Peripherals",
+      "stock": 5,
+      "description": "Compact mechanical keyboard with backlit switches.",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "title": "Wireless Mouse",
+      "price": 800,
+      "category": "Peripherals",
+      "stock": 12,
+      "description": "Silent wireless mouse with adjustable DPI."
+    },
+    {
+      "id": "3",
+      "title": "27-inch Monitor",
+      "price": 6500,
+      "category": "Displays",
+      "stock": 3,
+      "description": "QHD monitor for work and gaming."
+    },
+    {
+      "id": "4",
+      "title": "USB-C Hub",
+      "price": 950,
+      "category": "Accessories",
+      "stock": 8,
+      "description": "Seven-port adapter with HDMI and card reader."
+    },
+    {
+      "id": "5",
+      "title": "Gaming Headset",
+      "price": 2100,
+      "category": "Audio",
+      "stock": 7,
+      "description": "Over-ear headset with a detachable microphone."
+    },
+    {
+      "id": "6",
+      "title": "Webcam Full HD",
+      "price": 1350,
+      "category": "Accessories",
+      "stock": 9,
+      "description": "1080p webcam with automatic light correction."
+    },
+    {
+      "id": "7",
+      "title": "Desk Microphone",
+      "price": 1800,
+      "category": "Audio",
+      "stock": 4,
+      "description": "USB microphone for calls, streaming and recording."
+    },
+    {
+      "id": "8",
+      "title": "Laptop Stand",
+      "price": 720,
+      "category": "Accessories",
+      "stock": 14,
+      "description": "Adjustable aluminium stand for laptops up to 16 inches."
+    },
+    {
+      "id": "9",
+      "title": "Bluetooth Speaker",
+      "price": 1600,
+      "category": "Audio",
+      "stock": 6,
+      "description": "Portable speaker with Bluetooth connectivity."
+    },
+    {
+      "id": "10",
+      "title": "Mechanical Keyboard TKL",
+      "price": 2350,
+      "category": "Peripherals",
+      "stock": 5,
+      "description": "Tenkeyless keyboard with tactile mechanical switches."
+    },
+    {
+      "id": "11",
+      "title": "27-inch IPS Monitor",
+      "price": 7900,
+      "category": "Displays",
+      "stock": 3,
+      "description": "QHD IPS display with an adjustable stand."
+    },
+    {
+      "id": "12",
+      "title": "Portable SSD 1 TB",
+      "price": 3400,
+      "category": "Storage",
+      "stock": 8,
+      "description": "Compact external solid-state drive with USB-C."
+    },
+    {
+      "id": "13",
+      "title": "Wi-Fi Router AX1800",
+      "price": 2600,
+      "category": "Networking",
+      "stock": 5,
+      "description": "Dual-band Wi-Fi 6 router for a home network."
+    },
+    {
+      "id": "14",
+      "title": "Laptop 15.6-inch",
+      "price": 28900,
+      "category": "Computers",
+      "stock": 2,
+      "description": "Everyday laptop for study, office work and browsing."
+    },
+    {
+      "id": "15",
+      "title": "USB Flash Drive 128 GB",
+      "price": 420,
+      "category": "Storage",
+      "stock": 20,
+      "description": "Compact USB 3.0 flash drive for everyday file storage."
+    },
+    {
+      "id": "16",
+      "title": "Ergonomic Mouse Pad",
+      "price": 380,
+      "category": "Peripherals",
+      "stock": 16,
+      "description": "Desk mat with a soft wrist rest and non-slip base."
+    },
+    {
+      "id": "17",
+      "title": "USB-C Charger 65 W",
+      "price": 1250,
+      "category": "Accessories",
+      "stock": 10,
+      "description": "Compact power adapter for laptops and mobile devices."
+    },
+    {
+      "id": "18",
+      "title": "Noise-isolating Earbuds",
+      "price": 990,
+      "category": "Audio",
+      "stock": 11,
+      "description": "Wired in-ear headphones with an inline microphone."
+    },
+    {
+      "id": "19",
+      "title": "Graphics Tablet",
+      "price": 3200,
+      "category": "Peripherals",
+      "stock": 3,
+      "description": "Drawing tablet with a pressure-sensitive stylus."
+    },
+    {
+      "id": "20",
+      "title": "Ethernet Switch 8-Port",
+      "price": 1450,
+      "category": "Networking",
+      "stock": 6,
+      "description": "Unmanaged gigabit switch for wired home networks."
+    },
+    {
+      "id": "2fa3",
+      "title": "Tung Tung Sahur",
+      "price": 14.88,
+      "category": "Сувеніри",
+      "stock": 67,
+      "description": "Дуже корисний і хазяйновитий вуйко з битою"
+    },
+    {
+      "title": "Tung Tung",
+      "price": 14.88,
+      "category": "Приблуди",
+      "stock": 67,
+      "description": "Дуже корисний в хазяйстві вуйко",
+      "id": "ecfa"
+    }
+  ]
+}
